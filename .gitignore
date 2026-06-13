@@ -1,0 +1,289 @@
+# ══════════════════════════════════════════════════════════════════════════════
+#  Stock Prediction AI — .gitignore
+#  Covers: Python, FastAPI, Docker, PostgreSQL, Redis, LangChain, VS Code,
+#          PyCharm, macOS, Linux, Windows, Node (Grafana config), Terraform
+# ══════════════════════════════════════════════════════════════════════════════
+
+
+# ── Environment & Secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials/
+
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+MANIFEST
+
+
+# ── Virtual Environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+Pipfile.lock
+
+
+# ── Package Managers ──────────────────────────────────────────────────────────
+pip-log.txt
+pip-delete-this-directory.txt
+poetry.lock
+*.lock
+
+
+# ── Testing & Coverage ────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+coverage/
+htmlcov/
+*.coveragerc
+junit*.xml
+test-results/
+test-reports/
+.tox/
+.nox/
+
+
+# ── Type Checking ─────────────────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+.pyre/
+
+
+# ── Linting & Formatting ──────────────────────────────────────────────────────
+.ruff_cache/
+.black
+.flake8
+
+
+# ── Jupyter Notebooks ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+*.log.*
+log/
+app.log
+error.log
+access.log
+uvicorn.log
+
+
+# ── Database ──────────────────────────────────────────────────────────────────
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+postgres_data/
+pgdata/
+
+# Alembic — keep migrations, ignore generated temp files
+alembic/versions/*.pyc
+
+
+# ── Redis ─────────────────────────────────────────────────────────────────────
+redis_data/
+dump.rdb
+*.rdb
+appendonly.aof
+
+
+# ── Docker ───────────────────────────────────────────────────────────────────
+.docker/
+docker-data/
+prometheus_data/
+grafana_data/
+
+
+# ── Monitoring & Observability ────────────────────────────────────────────────
+monitoring/data/
+*.prom
+
+
+# ── LangChain / LangSmith / LangGraph ────────────────────────────────────────
+.langchain/
+langchain_cache/
+.langgraph/
+langsmith_traces/
+
+
+# ── OpenAI / AI Model Cache ───────────────────────────────────────────────────
+.openai/
+model_cache/
+embeddings_cache/
+vector_store/
+faiss_index/
+chroma_db/
+
+
+# ── OS — macOS ────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.AppleDouble
+.LSOverride
+Icon?
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+
+# ── OS — Windows ──────────────────────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+
+# ── OS — Linux ────────────────────────────────────────────────────────────────
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+
+# ── IDE — VS Code ─────────────────────────────────────────────────────────────
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+*.code-workspace
+
+
+# ── IDE — PyCharm / JetBrains ────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+
+# ── IDE — Sublime Text ───────────────────────────────────────────────────────
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+
+# ── IDE — Vim / Neovim ───────────────────────────────────────────────────────
+*.swp
+*.swo
+*~
+.netrwhist
+Session.vim
+.vim/
+
+
+# ── IDE — Emacs ───────────────────────────────────────────────────────────────
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+
+# ── Node / Grafana dashboard configs ─────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
+# ── Terraform (if used for infra) ─────────────────────────────────────────────
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.terraformrc
+terraform.rc
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+
+# ── Temporary & Misc ──────────────────────────────────────────────────────────
+tmp/
+temp/
+.tmp/
+.temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+*.patch
+.cache/
+.sass-cache/
+*.pid
+*.seed
+*.pid.lock
+profile_output/
+*.prof
+*.pyprof
+
+
+# ── Static / Media (generated) ───────────────────────────────────────────────
+staticfiles/
+mediafiles/
+collected_static/
+
+
+# ── Reports ──────────────────────────────────────────────────────────────────
+reports/
+*.html
+!templates/**/*.html
